@@ -1,0 +1,9 @@
+mysql:
+  rootPassword: mypass123
+  user: todo_user
+  database: tododb
+
+webapp:
+  image: bhadras/todo-app:v2
+  replicas: 1
+  serviceType: NodePort
